@@ -47,7 +47,7 @@
     "variant": "factory",
     "url": "https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800422.zip",
     "sha256": "533da479f1cead93dbd9ad9c0f68b17f71809f7632240534b9acd60a8ed04b8a",
-    "web_install": true
+    "web_install": false
   },
   "fogos": {
     "name": "moto g34 5G and g45 5G",
