@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f302a9f_04575e71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-10-24T23:08:00Z",
+      "side": 1,
+      "message": "Do we want to, now that we have the check?\n\nThe website still should in my opinion so that the user knows ahead of time that they\u0027ll hit this, but with the installer, it\u0027s less clear to me because it could block for people who may be running just another ROM.",
+      "revId": "b34b75a00ff03280ddfdc9cfa395abf70c2fe013",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
