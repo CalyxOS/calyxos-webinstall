@@ -21,12 +21,26 @@ pages:
     - pnpm install --frozen-lockfile
   script:
     - pnpm run build
+  variables:
+    BASE_URL: "/calyxos-webinstall"
+    PAGES_PREFIX: "$CI_COMMIT_REF_SLUG"
+  pages:
+    path_prefix: "$PAGES_PREFIX"
+    expire_in: 1 week
+  environment:
+    name: "Pages / $PAGES_PREFIX"
+    url: $CI_PAGES_URL
   artifacts:
     paths:
       - dist
   publish: dist
-  variables:
-    BASE_URL: "/calyxos-webinstall"
+  rules:
+    # Deploy the default branch (e.g. main) to the root URL with no prefix
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      variables:
+        PAGES_PREFIX: ""
+    # Deploy all other branches to their own subpath
+    - if: $CI_COMMIT_BRANCH
 
 build:
   image: docker:29
