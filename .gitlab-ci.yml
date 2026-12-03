@@ -27,8 +27,6 @@ pages:
   publish: dist
   variables:
     BASE_URL: "/calyxos-webinstall"
-  only:
-    - main
 
 build:
   image: docker:29
