@@ -43,7 +43,7 @@
       <h3 class="text-h3 mt-4">Remove Google accounts (FRP)</h3>
 
       <p class="text-body-1 mt-2">
-        Google's FRP (Factory Reset Protection) is a mechanism to protect stolen devices from being used without the rightful owner. Unfortunately, FRP does not work with CalyxOS, and can cause troubles when it comes time to relock the bootloader or use the system.
+        Google's FRP (Factory Reset Protection) is a mechanism to protect stolen devices from being used without the rightful owner.Unfortunately, FRP does not work with CalyxOS, and can cause troubles when it comes time to relock the bootloader or use the system.
       </p>
 
       <p class="text-body-1 mt-2">
@@ -73,19 +73,11 @@
         <h3 class="text-h3 mt-4">For Linux users</h3>
 
         <p class="text-body-1">
-          For users on <b>Ubuntu-based distros</b>, it is important to highlight that the use of browsers in <b>Snap packages</b> is not supported and does not work with our web installer. Make sure that you're using a native package, for Ubuntu, it may force a Snap on you.
+          For users on <b>Ubuntu or derivatives</b>, it is important to highlight that the use of browsers in <b>Snap packages</b> is not supported and does not work with our web installer. Ubuntu may force a Snap on you even when using apt.
         </p>
         <p class="text-body-1">
-            It may be required for the user to get udev rules from Android Platform Tools, this has been since been addressed in systemd, and it should not be required going forward, however, some distros, notably <i>Linux Mint</i>, do not have this available out of the box yet.
+          In our testing, browsers in <b>Flatpak</b> work fine, so long as they have the `device=all` permission.
         </p>
-
-        <p class="text-body-1 mt-2">
-          On Debian-based distros (Ubuntu, Mint), install the udev rules with the following command:
-        </p>
-        <pre>
-            sudo apt update
-            sudo apt install android-sdk-platform-tools-common
-        </pre>
       </div>
 
       <div v-else-if="isWindows">
